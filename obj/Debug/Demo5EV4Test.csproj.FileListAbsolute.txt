@@ -1,0 +1,7 @@
+E:\BE SEM 5 - 2026-2027\5EV4\Demo5EV4Test\bin\Debug\Demo5EV4Test.exe.config
+E:\BE SEM 5 - 2026-2027\5EV4\Demo5EV4Test\bin\Debug\Demo5EV4Test.exe
+E:\BE SEM 5 - 2026-2027\5EV4\Demo5EV4Test\bin\Debug\Demo5EV4Test.pdb
+E:\BE SEM 5 - 2026-2027\5EV4\Demo5EV4Test\obj\Debug\Demo5EV4Test.csproj.AssemblyReference.cache
+E:\BE SEM 5 - 2026-2027\5EV4\Demo5EV4Test\obj\Debug\Demo5EV4Test.csproj.CoreCompileInputs.cache
+E:\BE SEM 5 - 2026-2027\5EV4\Demo5EV4Test\obj\Debug\Demo5EV4Test.exe
+E:\BE SEM 5 - 2026-2027\5EV4\Demo5EV4Test\obj\Debug\Demo5EV4Test.pdb
